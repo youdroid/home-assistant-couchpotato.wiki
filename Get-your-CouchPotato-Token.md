@@ -1,5 +1,8 @@
-1. Go to your couchpotato web interface
-2. Press F12 and go to the network tab and search "media" in the search bar 
-3. Click to Movies on your left navigation bar
-4. One file on list, click on this file 
-5. The part in the url file behind /api/ is your couchpotato token
+1. Go to your CouchPotato web interface
+2. Open devTools (Press F12 and go to the network tab )
+3. Click on "Movies" in your CouchPotato Web Application in left navigation bar
+4. Return to your devTools window and search "media" in the search bar 
+5. One file in list, click on this file 
+6. The part of the url file behind /api/ is your CouchPotato token
+### Example
+![Example](https://github.com/youdroid/documentation/blob/master/couchpotato.PNG)
