@@ -3,6 +3,6 @@
 3. Click on "Movies" in your CouchPotato Web Application in left navigation bar
 4. Return to your devTools window and search "media" in the search bar 
 5. One file in list, click on this file 
-6. The part of the url file behind /api/ is your CouchPotato token
+6. The part of the url file between **/api/** and **/media.list/** is your CouchPotato token
 ### Example
 ![Example](https://github.com/youdroid/documentation/blob/master/couchpotato.PNG)
